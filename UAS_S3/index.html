@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jelajah Wisata Pesisir</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Jelajah Wisata Pesisir</h1>
+    <p>Pilih pengalaman alam, budaya, dan pesisir di Tanjungpinang dan Bintan.</p>
+  </header>
+
+  <h2>Cari Destinasi</h2>
+  <input id="cari" type="text" placeholder="Ketik nama destinasi" oninput="tampilkan()">
+  <button onclick="pilih('Semua')">Semua</button>
+  <button onclick="pilih('Alam')">Alam</button>
+  <button onclick="pilih('Budaya')">Budaya</button>
+  <button onclick="pilih('Ekowisata')">Ekowisata</button>
+  <p id="info"></p>
+
+  <div class="daftar-kartu">
+    <div class="kartu item" data-kategori="Alam">
+      <h3>Pantai Trikora</h3>
+      <p>Kenali pilihan rekreasi alam di kawasan pantai.</p>
+    </div>
+    <div class="kartu item" data-kategori="Budaya">
+      <h3>Pulau Penyengat</h3>
+      <p>Temukan informasi sejarah dan budaya.</p>
+    </div>
+    <div class="kartu item" data-kategori="Ekowisata">
+      <h3>Teluk Bakau</h3>
+      <p>Lihat informasi wisata dan lingkungan pesisir.</p>
+    </div>
+  </div>
+
+  <h2>Pilihan Destinasi</h2>
+  <table>
+    <tr><th>Destinasi</th><th>Kategori</th><th>Informasi Utama</th></tr>
+    <tr class="item" data-kategori="Alam"><td>Pantai Trikora</td><td>Alam</td><td>Aktivitas pantai</td></tr>
+    <tr class="item" data-kategori="Budaya"><td>Pulau Penyengat</td><td>Budaya</td><td>Sejarah dan budaya</td></tr>
+    <tr class="item" data-kategori="Ekowisata"><td>Teluk Bakau</td><td>Ekowisata</td><td>Lingkungan pesisir</td></tr>
+  </table>
+
+  <h2>Formulir Minat</h2>
+  <form onsubmit="kirim(event)">
+    <input type="text" placeholder="Nama" required>
+    <input type="email" placeholder="Email" required>
+    <select required>
+      <option value="">Pilih topik</option>
+      <option>Informasi rute</option>
+      <option>Kunjungan rombongan</option>
+      <option>Kerja sama</option>
+    </select>
+    <textarea placeholder="Pesan" rows="4" required></textarea>
+    <button type="submit">Kirim</button>
+  </form>
+
+  <p><small>Farel. 2501020134</small></p>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
